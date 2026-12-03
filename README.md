@@ -95,7 +95,7 @@ La API queda disponible en `http://localhost:8000/api`.
 - Un préstamo ya devuelto no puede devolverse de nuevo (409).
 
 ## Pruebas
-Utilicé ThundeClient para las pruebas de los endpoints.
+Utilicé ThunderClient para las pruebas de los endpoints.
 
 Las imagenes de las solicitudes está en `docs/img`.
 
@@ -106,6 +106,9 @@ Las imagenes de las solicitudes está en `docs/img`.
 - Prueba de GET para UN libro (200)
 ![GET LIBRO](docs/img/getlibro.png)
 
+- Prueba de GET para préstamos (200)
+[GET PRESTAMOS 200](docs/img/getprestamo200.png)
+
 
 - Prueba de dato invalido en GET (404)
 ![GET LIBRO 404](docs/img/getlibro404.png)
@@ -113,6 +116,9 @@ Las imagenes de las solicitudes está en `docs/img`.
 
 - Prueba de POST para un libro válido (201)
 ![POST LIBRO 201](docs/img/postlibro201.png)
+
+- Prueba de POST con autor INVÁLIDO (422)
+![POST LIBRO AUTOR INVALIDO 422](docs/img/postlibro422.png)
 
 
 - Prueba de PUT para el libro creado en POST (200)
