@@ -19,7 +19,7 @@ por socio y registro de devoluciones.
 ## Modelos
 
 **Autor** (`autores`)
-- `nombre`, `nacionalidad`
+- `nombre`, `nacionalidad` (no utilizada hasta el momento)
 - Tiene muchos libros (HasMany).
 
 **Libro** (`libros`)
